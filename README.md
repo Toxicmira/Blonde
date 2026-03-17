@@ -1,2 +1,2 @@
 # Blonde
-Just me having fun
+trying go navigate github
